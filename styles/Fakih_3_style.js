@@ -4,7 +4,7 @@ function categories_Fakih_3(feature, value, size, resolution, labelText,
                        labelFont, labelFill, bufferColor, bufferWidth,
                        placement) {
                 var valueStr = (value !== null && value !== undefined) ? value.toString() : 'default';
-                switch(valueStr) {case '7':
+                switch(valueStr) {case '20.1':
                     return [ new ol.style.Style({
         stroke: new ol.style.Stroke({color: 'rgba(165,165,165,1.0)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.988}),fill: new ol.style.Fill({color: 'rgba(0,0,255,0.30196078431372547)'}),
         text: createTextStyle(feature, resolution, labelText, labelFont,
@@ -12,7 +12,15 @@ function categories_Fakih_3(feature, value, size, resolution, labelText,
                               bufferWidth)
     })];
                     break;
-case '20':
+case '20.2':
+                    return [ new ol.style.Style({
+        stroke: new ol.style.Stroke({color: 'rgba(165,165,165,1.0)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.988}),fill: new ol.style.Fill({color: 'rgba(0,175,248,0.30196078431372547)'}),
+        text: createTextStyle(feature, resolution, labelText, labelFont,
+                              labelFill, placement, bufferColor,
+                              bufferWidth)
+    })];
+                    break;
+case '20.3':
                     return [ new ol.style.Style({
         stroke: new ol.style.Stroke({color: 'rgba(165,165,165,1.0)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.988}),fill: new ol.style.Fill({color: 'rgba(1,255,195,0.30196078431372547)'}),
         text: createTextStyle(feature, resolution, labelText, labelFont,
@@ -22,7 +30,23 @@ case '20':
                     break;
 case '64':
                     return [ new ol.style.Style({
+        stroke: new ol.style.Stroke({color: 'rgba(165,165,165,1.0)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.988}),fill: new ol.style.Fill({color: 'rgba(33,253,14,0.30196078431372547)'}),
+        text: createTextStyle(feature, resolution, labelText, labelFont,
+                              labelFill, placement, bufferColor,
+                              bufferWidth)
+    })];
+                    break;
+case '7.1':
+                    return [ new ol.style.Style({
         stroke: new ol.style.Stroke({color: 'rgba(165,165,165,1.0)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.988}),fill: new ol.style.Fill({color: 'rgba(230,255,1,0.30196078431372547)'}),
+        text: createTextStyle(feature, resolution, labelText, labelFont,
+                              labelFill, placement, bufferColor,
+                              bufferWidth)
+    })];
+                    break;
+case '7.2':
+                    return [ new ol.style.Style({
+        stroke: new ol.style.Stroke({color: 'rgba(165,165,165,1.0)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.988}),fill: new ol.style.Fill({color: 'rgba(255,135,1,0.30196078431372547)'}),
         text: createTextStyle(feature, resolution, labelText, labelFont,
                               labelFill, placement, bufferColor,
                               bufferWidth)
@@ -38,6 +62,14 @@ case '95':
                     break;
 case '96':
                     return [ new ol.style.Style({
+        stroke: new ol.style.Stroke({color: 'rgba(165,165,165,1.0)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.988}),fill: new ol.style.Fill({color: 'rgba(255,1,231,0.30196078431372547)'}),
+        text: createTextStyle(feature, resolution, labelText, labelFont,
+                              labelFill, placement, bufferColor,
+                              bufferWidth)
+    })];
+                    break;
+default:
+                    return [ new ol.style.Style({
         stroke: new ol.style.Stroke({color: 'rgba(165,165,165,1.0)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.988}),fill: new ol.style.Fill({color: 'rgba(170,0,255,0.30196078431372547)'}),
         text: createTextStyle(feature, resolution, labelText, labelFont,
                               labelFill, placement, bufferColor,
@@ -52,7 +84,7 @@ var style_Fakih_3 = function(feature, resolution){
     };
     
     var labelText = ""; 
-    var value = feature.get("NOZN");
+    var value = feature.get("NOZN.2");
     var labelFont = "10px, sans-serif";
     var labelFill = "#000000";
     var bufferColor = "";

@@ -9,7 +9,7 @@ var map = new ol.Map({
 });
 
 //initial view - epsg:3857 coordinates if not "Match project CRS"
-map.getView().fit([12565847.708060, -855733.379760, 12576079.879579, -849540.922371], map.getSize());
+map.getView().fit([12565606.549201, -855791.390159, 12575838.764083, -849598.932151], map.getSize());
 
 //full zooms only
 map.getView().setProperties({constrainResolution: true});
@@ -515,7 +515,6 @@ function onSingleClickWMS(evt) {
 
 map.on('singleclick', onSingleClickFeatures);
 map.on('singleclick', onSingleClickWMS);
-
 // ==== Tap-friendly Select (kompatibel, tidak bikin legend hilang) ====
 // Jangan set "condition" (biar default singleClick) -> aman lintas versi
 var tapSelect = new ol.interaction.Select({
@@ -1329,6 +1328,7 @@ document.addEventListener('DOMContentLoaded', function() {
     if (attributionControl) {
         bottomRightContainerDiv.appendChild(attributionControl);
     }
+
       /* === MATIKAN LAYER DATA SEBELUM DIKLIK DI LEGENDA (kecuali basemap) === */
 (function turnOffLayersForMobile() {
   // deteksi & matikan semua layer non-basemap di layersList
